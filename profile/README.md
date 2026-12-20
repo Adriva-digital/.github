@@ -1,4 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Adriva-digital/.github/main/profile/adriva.png" alt="Adriva digital logo" width="220"></p>
 <h1 align="center">Adriva digital</h1>
 <p align="center">Independent software &amp; applied research<br>Developer tooling · Reproducible analytics · Explainable machine learning</p>
 <p align="center"><img src="https://img.shields.io/badge/Developer%20Tooling-2563EB?style=flat-square" alt="Developer tooling"> <img src="https://img.shields.io/badge/Data%20Science-0D9488?style=flat-square" alt="Data science"> <img src="https://img.shields.io/badge/Applied%20ML%20%26%20Security-6D4AFF?style=flat-square" alt="Applied ML and security"></p>
